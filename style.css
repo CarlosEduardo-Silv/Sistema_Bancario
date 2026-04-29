@@ -1,0 +1,76 @@
+/* RESET */
+body {
+    margin: 0 !important;
+    font-family: Arial, sans-serif !important;
+    background: #eaf7ff !important;
+    color: #0f172a !important;
+}
+
+/* TOPO */
+.topo {
+    background: linear-gradient(90deg, #16a34a, #facc15, #38bdf8) !important;
+    padding: 18px !important;
+    text-align: center !important;
+    color: white !important;
+    font-size: 26px !important;
+    font-weight: bold !important;
+}
+
+/* CAIXA PADRÃO */
+.box {
+    background: white !important;
+    width: 420px !important;
+    margin: 80px auto !important;
+    padding: 30px !important;
+    border-radius: 18px !important;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12) !important;
+    text-align: center !important;
+    border-top: 8px solid #facc15 !important;
+}
+
+/* INPUT */
+input {
+    width: 100% !important;
+    padding: 12px !important;
+    margin: 10px 0 !important;
+    border-radius: 10px !important;
+    border: 1px solid #ccc !important;
+}
+
+/* BOTÃO */
+button {
+    width: 100% !important;
+    padding: 12px !important;
+    background: #38bdf8 !important;
+    color: #062e20 !important;
+    border: none !important;
+    border-radius: 10px !important;
+    cursor: pointer !important;
+    font-weight: bold !important;
+}
+
+button:hover {
+    background: #16a34a !important;
+    color: white !important;
+}
+
+/* LINKS */
+.voltar {
+    display: block !important;
+    background: #2563eb !important;
+    color: white !important;
+    padding: 12px !important;
+    margin-top: 15px !important;
+    border-radius: 10px !important;
+    text-decoration: none !important;
+}
+
+/* ERROS */
+.erro {
+    color: #dc2626 !important;
+}
+
+/* SUCESSO */
+.msg {
+    color: #16a34a !important;
+}

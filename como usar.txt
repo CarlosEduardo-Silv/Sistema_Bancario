@@ -1,0 +1,17 @@
+Sistema Bancário
+
+Projeto simples de banco com:
+- Depósito
+- Saque
+- PIX
+- Consulta de saldo
+- Empréstimo
+
+## Tecnologias
+- PHP
+- MySQL
+- HTML/CSS
+
+## Como rodar
+1. Importar banco de dados
+2. Rodar no XAMPP
